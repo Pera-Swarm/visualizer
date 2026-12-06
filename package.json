@@ -65,7 +65,7 @@
       "es6-promise": "4.2.8",
       "gh-pages": "5.0.0",
       "jquery": "3.5.1",
-      "mqtt": "4.2.8",
+      "mqtt": "5.17.0",
       "paho-mqtt": "1.1.0",
       "prettier": "2.2.1",
       "stream-browserify": "3.0.0",
