@@ -246,8 +246,8 @@ importers:
   .:
     dependencies:
       '@tweenjs/tween.js':
-        specifier: 18.6.4
-        version: 18.6.4
+        specifier: 25.0.0
+        version: 25.0.0
       es6-promise:
         specifier: 4.2.8
         version: 4.2.8
@@ -1281,8 +1281,8 @@ packages:
   '@sinclair/typebox@0.34.49':
     resolution: {integrity: sha512-brySQQs7Jtn0joV8Xh9ZV/hZb9Ozb0pmazDIASBkYKCjXrXU3mpcFahmK/z4YDhGkQvP9mWJbVyahdtU5wQA+A==}
 
-  '@tweenjs/tween.js@18.6.4':
-    resolution: {integrity: sha512-lB9lMjuqjtuJrx7/kOkqQBtllspPIN+96OvTCeJ2j5FEzinoAXTdAMFnDAQT1KVPRlnYfBrqxtqP66vDM40xxQ==}
+  '@tweenjs/tween.js@25.0.0':
+    resolution: {integrity: sha512-XKLA6syeBUaPzx4j3qwMqzzq+V4uo72BnlbOjmuljLrRqdsd3qnzvZZoxvMHZ23ndsRS4aufU6JOZYpCbU6T1A==}
 
   '@types/body-parser@1.19.6':
     resolution: {integrity: sha512-HLFeCYgz89uk22N5Qg3dvGvsv46B8GLvKKo1zKG4NybA8U2DiEO3w9lqGg29t/tfLRJpJ6iQxnVw4OnB7MoM9g==}
@@ -5455,7 +5455,7 @@ snapshots:
 
   '@sinclair/typebox@0.34.49': {}
 
-  '@tweenjs/tween.js@18.6.4': {}
+  '@tweenjs/tween.js@25.0.0': {}
 
   '@types/body-parser@1.19.6':
     dependencies:
