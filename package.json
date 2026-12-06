@@ -67,7 +67,7 @@
       "jquery": "3.5.1",
       "mqtt": "5.17.0",
       "paho-mqtt": "1.1.0",
-      "prettier": "2.2.1",
+      "prettier": "3.10.1",
       "stream-browserify": "3.0.0",
       "three": "0.187.0",
       "three-stl-loader": "1.0.6"
