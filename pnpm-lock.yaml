@@ -322,8 +322,8 @@ importers:
         specifier: 8.2.2
         version: 8.2.2(postcss@8.5.34)(webpack@5.113.0)
       rimraf:
-        specifier: 3.0.2
-        version: 3.0.2
+        specifier: 6.1.4
+        version: 6.1.4
       sass:
         specifier: 1.108.2
         version: 1.108.2
@@ -3022,6 +3022,9 @@ packages:
     resolution: {integrity: sha512-R4nPAVTAU0B9D35/Gk3uJf/7XYbQcyohSKdvAxIRSNghFl4e71hVoGnBNQz9cWaXxO2I10KTC+3jMdvvoKw6dQ==}
     engines: {node: '>=6'}
 
+  package-json-from-dist@1.0.1:
+    resolution: {integrity: sha512-UEZIS3/by4OC8vL3P2dTXRETpebLI2NiI5vIrjaD/5UtrkFX/tNbwjTSRAGC/+7CAo2pIcBaRgWmcBBHcsaCIw==}
+
   paho-mqtt@1.1.0:
     resolution: {integrity: sha512-KPbL9KAB0ASvhSDbOrZBaccXS+/s7/LIofbPyERww8hM5Ko71GUJQ6Nmg0BWqj8phAIT8zdf/Sd/RftHU9i2HA==}
 
@@ -3493,6 +3496,11 @@ packages:
   rimraf@3.0.2:
     resolution: {integrity: sha512-JZkJMZkAGFFPP2YqXZXPbMlMBgsxzE8ILs4lMIX/2o0L9UBw9O/Y3o6wFw/i9YLapcUJWwqbi3kdxIPdC62TIA==}
     deprecated: Rimraf versions prior to v4 are no longer supported
+    hasBin: true
+
+  rimraf@6.1.4:
+    resolution: {integrity: sha512-Fk3reQDVPZUMbEm7Zwxz03BWQMW3V5buSk9aU8OckTrO8A1nQtbqvYsAantGNermwsIsXcuOBqcoJ3HuMELctw==}
+    engines: {node: 20 || >=22}
     hasBin: true
 
   ripemd160@2.0.3:
@@ -7284,6 +7292,8 @@ snapshots:
 
   p-try@2.2.0: {}
 
+  package-json-from-dist@1.0.1: {}
+
   paho-mqtt@1.1.0: {}
 
   param-case@3.0.4:
@@ -7764,6 +7774,11 @@ snapshots:
   rimraf@3.0.2:
     dependencies:
       glob: 14.0.7
+
+  rimraf@6.1.4:
+    dependencies:
+      glob: 14.0.7
+      package-json-from-dist: 1.0.1
 
   ripemd160@2.0.3:
     dependencies:
