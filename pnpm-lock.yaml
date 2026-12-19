@@ -258,14 +258,14 @@ importers:
         specifier: 3.5.1
         version: 3.5.1
       mqtt:
-        specifier: 5.17.0
-        version: 5.17.0(supports-color@8.1.1)
+        specifier: 5.18.0
+        version: 5.18.0(supports-color@8.1.1)
       paho-mqtt:
         specifier: 1.1.0
         version: 1.1.0
       prettier:
-        specifier: 3.10.1
-        version: 3.10.1
+        specifier: 3.10.3
+        version: 3.10.3
       stream-browserify:
         specifier: 3.0.0
         version: 3.0.0
@@ -284,7 +284,7 @@ importers:
         version: 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       autoprefixer:
         specifier: 10.7.1
-        version: 10.7.1(postcss@8.5.34)
+        version: 10.7.1(postcss@8.5.35)
       babel-loader:
         specifier: 10.1.1
         version: 10.1.1(@babel/core@7.29.17(supports-color@8.1.1))(webpack@5.113.0)
@@ -316,35 +316,35 @@ importers:
         specifier: 4.1.5
         version: 4.1.5
       postcss:
-        specifier: 8.5.34
-        version: 8.5.34
+        specifier: 8.5.35
+        version: 8.5.35
       postcss-loader:
         specifier: 8.2.2
-        version: 8.2.2(postcss@8.5.34)(webpack@5.113.0)
+        version: 8.2.2(postcss@8.5.35)(webpack@5.113.0)
       rimraf:
         specifier: 3.0.2
         version: 3.0.2
       sass:
-        specifier: 1.108.2
-        version: 1.108.2
+        specifier: 1.109.0
+        version: 1.109.0
       sass-loader:
         specifier: 17.1.1
-        version: 17.1.1(sass@1.108.2)(webpack@5.113.0)
+        version: 17.1.1(sass@1.109.0)(webpack@5.113.0)
       style-loader:
         specifier: 4.0.0
         version: 4.0.0(webpack@5.113.0)
       terser-webpack-plugin:
         specifier: 5.6.1
-        version: 5.6.1(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(webpack@5.113.0)
+        version: 5.6.1(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(webpack@5.113.0)
       webpack:
         specifier: 5.113.0
-        version: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+        version: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
       webpack-cli:
-        specifier: 7.3.1
-        version: 7.3.1(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@5.2.7)(webpack@5.113.0)
+        specifier: 7.3.3
+        version: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@5.2.7)(webpack@5.113.0)
       webpack-dev-server:
         specifier: 5.2.7
-        version: 5.2.7(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(tslib@2.9.1)(webpack-cli@7.3.1)(webpack@5.113.0)
+        version: 5.2.7(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(tslib@2.9.1)(webpack-cli@7.3.3)(webpack@5.113.0)
 
 packages:
 
@@ -2904,8 +2904,8 @@ packages:
   mqtt-packet@9.0.2:
     resolution: {integrity: sha512-MvIY0B8/qjq7bKxdN1eD+nrljoeaai+qjLJgfRn3TiMuz0pamsIWY2bFODPZMSNmabsLANXsLl4EMoWvlaTZWA==}
 
-  mqtt@5.17.0:
-    resolution: {integrity: sha512-ZW1PXUkJ6EwnLHy68r6r9eHpmaSB1HEE1vA+w3PgKrto2xV/iB1eNAoaTxpgopovYlAnokkvO3b9S5NgCLGb+Q==}
+  mqtt@5.18.0:
+    resolution: {integrity: sha512-Q5Xmjmc2JxsWXGZj0xJH1n/YgR5HMO0gfysrMrUQfJIQaZ4oJG3jtoa37h1jG4SbT5HZrVakOHrHTk2i2Q6ctQ==}
     engines: {node: '>=16.0.0'}
     hasBin: true
 
@@ -3323,16 +3323,16 @@ packages:
   postcss-value-parser@4.2.0:
     resolution: {integrity: sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==}
 
-  postcss@8.5.34:
-    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
+  postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
   prelude-ls@1.2.1:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -3545,8 +3545,8 @@ packages:
       webpack:
         optional: true
 
-  sass@1.108.2:
-    resolution: {integrity: sha512-kugK8djotnG9HQRPTOf36asKYlxg8rWWsNLYHOgWDIVOiZQqlRfKBgF4XXM6kfw146kIDMvm57B4GIkvDSyTzA==}
+  sass@1.109.0:
+    resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -4015,12 +4015,12 @@ packages:
   wbuf@1.7.3:
     resolution: {integrity: sha512-O84QOnr0icsbFGLS0O3bI5FswxzRr8/gHwWkDlQFskhSPryQXvrTMxjxGP4+iWYoauLoBvfDpkrOauZ+0iZpDA==}
 
-  webpack-cli@7.3.1:
-    resolution: {integrity: sha512-enXzN0/2fWHX3tP2gpTV6U8/zz5RSbfWjSAc0VXOi0+hOY4ePdHanA+2kxrAC/SX0LHO4fOX5c9G1TdwpvUj/g==}
+  webpack-cli@7.3.3:
+    resolution: {integrity: sha512-oAceugsrptqM8+nPAfIh0MNBAbdm16PnH/+cOoLn1i9LZZU7jztYiqpcQm+ixlM/8lNCNtUPRdg9hYgLdwklsw==}
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
-      '@bomb.sh/tab': ^0.0.22
+      '@bomb.sh/tab': ^0.0.22 || ^0.0.23
       js-yaml: ^4.3.2
       json5: ^2.2.3
       toml: ^3.0.0 || ^4.0.0 || ^5.0.0
@@ -5520,13 +5520,13 @@ snapshots:
 
   async@3.2.6: {}
 
-  autoprefixer@10.7.1(postcss@8.5.34):
+  autoprefixer@10.7.1(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
       caniuse-lite: 1.0.30001830
       fraction.js: 5.3.4
       picocolors: 1.1.1
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
   available-typed-arrays@1.0.7:
@@ -5538,7 +5538,7 @@ snapshots:
       '@babel/core': 7.29.17(supports-color@8.1.1)
       find-up: 5.0.0
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
 
   babel-plugin-polyfill-corejs2@0.4.17(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
@@ -5782,7 +5782,7 @@ snapshots:
 
   cname-webpack-plugin@3.0.0(webpack@5.113.0):
     dependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
 
   color-convert@1.9.3:
     dependencies:
@@ -5918,32 +5918,32 @@ snapshots:
 
   crypto@1.0.1: {}
 
-  css-declaration-sorter@7.4.0(postcss@8.5.34):
+  css-declaration-sorter@7.4.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   css-loader@7.1.5(webpack@5.113.0):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.34)
-      postcss: 8.5.34
-      postcss-modules-extract-imports: 3.1.0(postcss@8.5.34)
-      postcss-modules-local-by-default: 4.2.0(postcss@8.5.34)
-      postcss-modules-scope: 3.2.1(postcss@8.5.34)
-      postcss-modules-values: 4.0.0(postcss@8.5.34)
+      icss-utils: 5.1.0(postcss@8.5.35)
+      postcss: 8.5.35
+      postcss-modules-extract-imports: 3.1.0(postcss@8.5.35)
+      postcss-modules-local-by-default: 4.2.0(postcss@8.5.35)
+      postcss-modules-scope: 3.2.1(postcss@8.5.35)
+      postcss-modules-values: 4.0.0(postcss@8.5.35)
       postcss-value-parser: 4.2.0
       semver: 7.8.0
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
 
   css-minimizer-webpack-plugin@8.0.0(clean-css@5.3.3)(csso@5.0.5)(webpack@5.113.0):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
-      cssnano: 7.1.9(postcss@8.5.34)
+      cssnano: 7.1.9(postcss@8.5.35)
       jest-worker: 30.4.1
-      postcss: 8.5.34
+      postcss: 8.5.35
       schema-utils: 4.3.3
       serialize-javascript: 7.1.5
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
     optionalDependencies:
       clean-css: 5.3.3
       csso: 5.0.5
@@ -5980,49 +5980,49 @@ snapshots:
 
   cssesc@3.0.0: {}
 
-  cssnano-preset-default@7.0.17(postcss@8.5.34):
+  cssnano-preset-default@7.0.17(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
-      css-declaration-sorter: 7.4.0(postcss@8.5.34)
-      cssnano-utils: 5.0.3(postcss@8.5.34)
-      postcss: 8.5.34
-      postcss-calc: 10.1.1(postcss@8.5.34)
-      postcss-colormin: 7.0.10(postcss@8.5.34)
-      postcss-convert-values: 7.0.12(postcss@8.5.34)
-      postcss-discard-comments: 7.0.8(postcss@8.5.34)
-      postcss-discard-duplicates: 7.0.4(postcss@8.5.34)
-      postcss-discard-empty: 7.0.3(postcss@8.5.34)
-      postcss-discard-overridden: 7.0.3(postcss@8.5.34)
-      postcss-merge-longhand: 7.0.7(postcss@8.5.34)
-      postcss-merge-rules: 7.0.11(postcss@8.5.34)
-      postcss-minify-font-values: 7.0.3(postcss@8.5.34)
-      postcss-minify-gradients: 7.0.5(postcss@8.5.34)
-      postcss-minify-params: 7.0.9(postcss@8.5.34)
-      postcss-minify-selectors: 7.1.2(postcss@8.5.34)
-      postcss-normalize-charset: 7.0.3(postcss@8.5.34)
-      postcss-normalize-display-values: 7.0.3(postcss@8.5.34)
-      postcss-normalize-positions: 7.0.4(postcss@8.5.34)
-      postcss-normalize-repeat-style: 7.0.4(postcss@8.5.34)
-      postcss-normalize-string: 7.0.3(postcss@8.5.34)
-      postcss-normalize-timing-functions: 7.0.3(postcss@8.5.34)
-      postcss-normalize-unicode: 7.0.9(postcss@8.5.34)
-      postcss-normalize-url: 7.0.3(postcss@8.5.34)
-      postcss-normalize-whitespace: 7.0.3(postcss@8.5.34)
-      postcss-ordered-values: 7.0.4(postcss@8.5.34)
-      postcss-reduce-initial: 7.0.9(postcss@8.5.34)
-      postcss-reduce-transforms: 7.0.3(postcss@8.5.34)
-      postcss-svgo: 7.1.3(postcss@8.5.34)
-      postcss-unique-selectors: 7.0.7(postcss@8.5.34)
+      css-declaration-sorter: 7.4.0(postcss@8.5.35)
+      cssnano-utils: 5.0.3(postcss@8.5.35)
+      postcss: 8.5.35
+      postcss-calc: 10.1.1(postcss@8.5.35)
+      postcss-colormin: 7.0.10(postcss@8.5.35)
+      postcss-convert-values: 7.0.12(postcss@8.5.35)
+      postcss-discard-comments: 7.0.8(postcss@8.5.35)
+      postcss-discard-duplicates: 7.0.4(postcss@8.5.35)
+      postcss-discard-empty: 7.0.3(postcss@8.5.35)
+      postcss-discard-overridden: 7.0.3(postcss@8.5.35)
+      postcss-merge-longhand: 7.0.7(postcss@8.5.35)
+      postcss-merge-rules: 7.0.11(postcss@8.5.35)
+      postcss-minify-font-values: 7.0.3(postcss@8.5.35)
+      postcss-minify-gradients: 7.0.5(postcss@8.5.35)
+      postcss-minify-params: 7.0.9(postcss@8.5.35)
+      postcss-minify-selectors: 7.1.2(postcss@8.5.35)
+      postcss-normalize-charset: 7.0.3(postcss@8.5.35)
+      postcss-normalize-display-values: 7.0.3(postcss@8.5.35)
+      postcss-normalize-positions: 7.0.4(postcss@8.5.35)
+      postcss-normalize-repeat-style: 7.0.4(postcss@8.5.35)
+      postcss-normalize-string: 7.0.3(postcss@8.5.35)
+      postcss-normalize-timing-functions: 7.0.3(postcss@8.5.35)
+      postcss-normalize-unicode: 7.0.9(postcss@8.5.35)
+      postcss-normalize-url: 7.0.3(postcss@8.5.35)
+      postcss-normalize-whitespace: 7.0.3(postcss@8.5.35)
+      postcss-ordered-values: 7.0.4(postcss@8.5.35)
+      postcss-reduce-initial: 7.0.9(postcss@8.5.35)
+      postcss-reduce-transforms: 7.0.3(postcss@8.5.35)
+      postcss-svgo: 7.1.3(postcss@8.5.35)
+      postcss-unique-selectors: 7.0.7(postcss@8.5.35)
 
-  cssnano-utils@5.0.3(postcss@8.5.34):
+  cssnano-utils@5.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  cssnano@7.1.9(postcss@8.5.34):
+  cssnano@7.1.9(postcss@8.5.35):
     dependencies:
-      cssnano-preset-default: 7.0.17(postcss@8.5.34)
+      cssnano-preset-default: 7.0.17(postcss@8.5.35)
       lilconfig: 3.1.3
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   csso@5.0.5:
     dependencies:
@@ -6683,7 +6683,7 @@ snapshots:
       pretty-error: 4.0.0
       tapable: 2.3.3
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
 
   htmlparser2@6.1.0:
     dependencies:
@@ -6738,9 +6738,9 @@ snapshots:
     dependencies:
       safer-buffer: 2.1.2
 
-  icss-utils@5.1.0(postcss@8.5.34):
+  icss-utils@5.1.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   ieee754@1.2.1: {}
 
@@ -7100,7 +7100,7 @@ snapshots:
     dependencies:
       schema-utils: 4.3.3
       tapable: 2.3.3
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
 
   minimalistic-assert@1.0.1: {}
 
@@ -7117,18 +7117,18 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.14.1(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack@5.113.0):
+  minimizer-webpack-plugin@5.14.1(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack@5.113.0):
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.6(webpack@5.113.0)
       terser: 5.51.4
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
     optionalDependencies:
       clean-css: 5.3.3
-      cssnano: 7.1.9(postcss@8.5.34)
+      cssnano: 7.1.9(postcss@8.5.35)
       csso: 5.0.5
       html-minifier-terser: 6.1.0
-      postcss: 8.5.34
+      postcss: 8.5.35
       svgo: 4.1.0
 
   minipass@7.1.3: {}
@@ -7141,7 +7141,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  mqtt@5.17.0(supports-color@8.1.1):
+  mqtt@5.18.0(supports-color@8.1.1):
     dependencies:
       '@types/readable-stream': 4.0.25
       '@types/ws': 8.18.1
@@ -7377,196 +7377,196 @@ snapshots:
 
   possible-typed-array-names@1.1.0: {}
 
-  postcss-calc@10.1.1(postcss@8.5.34):
+  postcss-calc@10.1.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
 
-  postcss-colormin@7.0.10(postcss@8.5.34):
+  postcss-colormin@7.0.10(postcss@8.5.35):
     dependencies:
       '@colordx/core': 5.4.3
       browserslist: 4.29.6
       caniuse-api: 3.0.0
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-convert-values@7.0.12(postcss@8.5.34):
+  postcss-convert-values@7.0.12(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-discard-comments@7.0.8(postcss@8.5.34):
+  postcss-discard-comments@7.0.8(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
 
-  postcss-discard-duplicates@7.0.4(postcss@8.5.34):
+  postcss-discard-duplicates@7.0.4(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-discard-empty@7.0.3(postcss@8.5.34):
+  postcss-discard-empty@7.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-discard-overridden@7.0.3(postcss@8.5.34):
+  postcss-discard-overridden@7.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-loader@8.2.2(postcss@8.5.34)(webpack@5.113.0):
+  postcss-loader@8.2.2(postcss@8.5.35)(webpack@5.113.0):
     dependencies:
       cosmiconfig: 9.0.1
       jiti: 2.7.0
-      postcss: 8.5.34
+      postcss: 8.5.35
       semver: 7.8.0
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
     transitivePeerDependencies:
       - typescript
 
-  postcss-merge-longhand@7.0.7(postcss@8.5.34):
+  postcss-merge-longhand@7.0.7(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
-      stylehacks: 7.0.11(postcss@8.5.34)
+      stylehacks: 7.0.11(postcss@8.5.35)
 
-  postcss-merge-rules@7.0.11(postcss@8.5.34):
+  postcss-merge-rules@7.0.11(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
       caniuse-api: 3.0.0
-      cssnano-utils: 5.0.3(postcss@8.5.34)
-      postcss: 8.5.34
+      cssnano-utils: 5.0.3(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
 
-  postcss-minify-font-values@7.0.3(postcss@8.5.34):
+  postcss-minify-font-values@7.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-minify-gradients@7.0.5(postcss@8.5.34):
+  postcss-minify-gradients@7.0.5(postcss@8.5.35):
     dependencies:
       '@colordx/core': 5.4.3
-      cssnano-utils: 5.0.3(postcss@8.5.34)
-      postcss: 8.5.34
+      cssnano-utils: 5.0.3(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-minify-params@7.0.9(postcss@8.5.34):
+  postcss-minify-params@7.0.9(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
-      cssnano-utils: 5.0.3(postcss@8.5.34)
-      postcss: 8.5.34
+      cssnano-utils: 5.0.3(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-minify-selectors@7.1.2(postcss@8.5.34):
+  postcss-minify-selectors@7.1.2(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
       caniuse-api: 3.0.0
       cssesc: 3.0.0
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
 
-  postcss-modules-extract-imports@3.1.0(postcss@8.5.34):
+  postcss-modules-extract-imports@3.1.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-modules-local-by-default@4.2.0(postcss@8.5.34):
+  postcss-modules-local-by-default@4.2.0(postcss@8.5.35):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.34)
-      postcss: 8.5.34
+      icss-utils: 5.1.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
 
-  postcss-modules-scope@3.2.1(postcss@8.5.34):
+  postcss-modules-scope@3.2.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
 
-  postcss-modules-values@4.0.0(postcss@8.5.34):
+  postcss-modules-values@4.0.0(postcss@8.5.35):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.34)
-      postcss: 8.5.34
+      icss-utils: 5.1.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  postcss-normalize-charset@7.0.3(postcss@8.5.34):
+  postcss-normalize-charset@7.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-normalize-display-values@7.0.3(postcss@8.5.34):
+  postcss-normalize-display-values@7.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-positions@7.0.4(postcss@8.5.34):
+  postcss-normalize-positions@7.0.4(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-repeat-style@7.0.4(postcss@8.5.34):
+  postcss-normalize-repeat-style@7.0.4(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-string@7.0.3(postcss@8.5.34):
+  postcss-normalize-string@7.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-timing-functions@7.0.3(postcss@8.5.34):
+  postcss-normalize-timing-functions@7.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-unicode@7.0.9(postcss@8.5.34):
+  postcss-normalize-unicode@7.0.9(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-url@7.0.3(postcss@8.5.34):
+  postcss-normalize-url@7.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-whitespace@7.0.3(postcss@8.5.34):
+  postcss-normalize-whitespace@7.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-ordered-values@7.0.4(postcss@8.5.34):
+  postcss-ordered-values@7.0.4(postcss@8.5.35):
     dependencies:
-      cssnano-utils: 5.0.3(postcss@8.5.34)
-      postcss: 8.5.34
+      cssnano-utils: 5.0.3(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-reduce-initial@7.0.9(postcss@8.5.34):
+  postcss-reduce-initial@7.0.9(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
       caniuse-api: 3.0.0
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-reduce-transforms@7.0.3(postcss@8.5.34):
+  postcss-reduce-transforms@7.0.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
   postcss-selector-parser@7.2.1:
     dependencies:
       util-deprecate: 1.0.2
 
-  postcss-svgo@7.1.3(postcss@8.5.34):
+  postcss-svgo@7.1.3(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
       svgo: 4.1.0
 
-  postcss-unique-selectors@7.0.7(postcss@8.5.34):
+  postcss-unique-selectors@7.0.7(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
 
   postcss-value-parser@4.2.0: {}
 
-  postcss@8.5.34:
+  postcss@8.5.35:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
@@ -7574,7 +7574,7 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier@3.10.1: {}
+  prettier@3.10.3: {}
 
   pretty-error@4.0.0:
     dependencies:
@@ -7801,12 +7801,12 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sass-loader@17.1.1(sass@1.108.2)(webpack@5.113.0):
+  sass-loader@17.1.1(sass@1.109.0)(webpack@5.113.0):
     optionalDependencies:
-      sass: 1.108.2
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      sass: 1.109.0
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
 
-  sass@1.108.2:
+  sass@1.109.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.2.1
@@ -7830,7 +7830,7 @@ snapshots:
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
 
   select-hose@2.0.0: {}
 
@@ -8099,12 +8099,12 @@ snapshots:
 
   style-loader@4.0.0(webpack@5.113.0):
     dependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
 
-  stylehacks@7.0.11(postcss@8.5.34):
+  stylehacks@7.0.11(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
 
   supports-color@5.5.0:
@@ -8135,19 +8135,19 @@ snapshots:
 
   tapable@2.3.5: {}
 
-  terser-webpack-plugin@5.6.1(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(webpack@5.113.0):
+  terser-webpack-plugin@5.6.1(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(webpack@5.113.0):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.3.3
       terser: 5.51.4
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
     optionalDependencies:
       clean-css: 5.3.3
-      cssnano: 7.1.9(postcss@8.5.34)
+      cssnano: 7.1.9(postcss@8.5.35)
       csso: 5.0.5
       html-minifier-terser: 6.1.0
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   terser@5.51.4:
     dependencies:
@@ -8301,19 +8301,19 @@ snapshots:
     dependencies:
       minimalistic-assert: 1.0.1
 
-  webpack-cli@7.3.1(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@5.2.7)(webpack@5.113.0):
+  webpack-cli@7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@5.2.7)(webpack@5.113.0):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 4.3.2
       json5: 2.2.3
-      webpack-dev-server: 5.2.7(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(tslib@2.9.1)(webpack-cli@7.3.1)(webpack@5.113.0)
+      webpack-dev-server: 5.2.7(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(tslib@2.9.1)(webpack-cli@7.3.3)(webpack@5.113.0)
 
   webpack-dev-middleware@7.4.6(tslib@2.9.1)(webpack@5.113.0):
     dependencies:
@@ -8324,11 +8324,11 @@ snapshots:
       range-parser: 1.2.1
       schema-utils: 4.8.6(webpack@5.113.0)
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
     transitivePeerDependencies:
       - tslib
 
-  webpack-dev-server@5.2.7(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(tslib@2.9.1)(webpack-cli@7.3.1)(webpack@5.113.0):
+  webpack-dev-server@5.2.7(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(tslib@2.9.1)(webpack-cli@7.3.3)(webpack@5.113.0):
     dependencies:
       '@types/bonjour': 3.5.13
       '@types/connect-history-api-fallback': 1.5.4
@@ -8359,8 +8359,8 @@ snapshots:
       webpack-dev-middleware: 7.4.6(tslib@2.9.1)(webpack@5.113.0)
       ws: 8.23.1
     optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1)
-      webpack-cli: 7.3.1(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@5.2.7)(webpack@5.113.0)
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
+      webpack-cli: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@5.2.7)(webpack@5.113.0)
     transitivePeerDependencies:
       - bufferutil
       - debug
@@ -8376,7 +8376,7 @@ snapshots:
 
   webpack-sources@3.7.1: {}
 
-  webpack@5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack-cli@7.3.1):
+  webpack@5.113.0(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3):
     dependencies:
       '@types/estree': 1.0.9
       '@types/json-schema': 7.0.15
@@ -8389,13 +8389,13 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.14.1(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@4.1.0)(webpack@5.113.0)
+      minimizer-webpack-plugin: 5.14.1(clean-css@5.3.3)(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack@5.113.0)
       schema-utils: 4.8.6(webpack@5.113.0)
       tapable: 2.3.5
       watchpack: 2.6.4
       webpack-sources: 3.7.1
     optionalDependencies:
-      webpack-cli: 7.3.1(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@5.2.7)(webpack@5.113.0)
+      webpack-cli: 7.3.3(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@5.2.7)(webpack@5.113.0)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
